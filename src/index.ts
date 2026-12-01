@@ -3,7 +3,7 @@ import { createMcpHandler } from "agents/mcp/server";
 import { z } from "zod";
 
 // Pega entre las comillas el enlace HTTPS publicado como CSV en Google Sheets.
-const VACANTES_CSV_URL = "";
+const VACANTES_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR8R-YrneicsTzj5uH92pyXGliF9ipNM2_gOd-AU_1V5xFK7NjqFlM-MDHLoZSWckYYp2tObLisuGBf/pubhtml";
 const MAX_RESULTS = 20;
 const COLUMNS = ["puesto", "especialidad", "ubicacion", "estatus", "requisitos", "enlace"] as const;
 
